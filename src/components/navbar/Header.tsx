@@ -1,7 +1,6 @@
 "use client";
 
 import { AlignCenter, Home, X } from "lucide-react";
-import Container from "../Container";
 import Link from "next/link";
 import { Button } from "../ui/button";
 import {
@@ -52,8 +51,8 @@ const Header = () => {
   }, []);
 
   return (
-    <header className="font-medium mt-6">
-      <nav className="bg-foreground/5 border border-foreground/10 backdrop-blur-lg w-full sm:max-w-md mx-auto py-3 sm:rounded-lg shadow-md flex justify-start items-center">
+    <header className="font-medium pt-6">
+      <nav className="bg-foreground/5 border border-foreground/10 backdrop-blur-lg w-full sm:max-w-lg mx-auto py-3 sm:rounded-lg shadow-md flex justify-start items-center">
         <ul className="flex gap-4 items-center justify-between pl-4 sm:px-4 w-full">
           <Tooltip>
             <TooltipTrigger>
